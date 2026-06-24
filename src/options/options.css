@@ -1,0 +1,215 @@
+/* Margin — options page. Built on tokens.css + components.css. */
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+body.margin-app {
+  color: var(--m-text);
+  font-family: var(--m-font);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  background-color: var(--m-bg);
+  background-image: radial-gradient(var(--m-dot) 1.1px, transparent 1.6px);
+  background-size: 24px 24px;
+  background-position: -1px -1px;
+  background-attachment: fixed;
+}
+
+.mo-page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.mo-header {
+  margin-bottom: 4px;
+}
+.mo-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 650;
+  font-size: 18px;
+}
+.mo-brand-tab {
+  width: 11px;
+  height: 17px;
+  border-radius: 0 3px 3px 0;
+  background: var(--m-amber);
+  box-shadow: inset -2px 0 0 var(--m-amber-deep);
+}
+.mo-header h1 {
+  margin: 10px 0 6px;
+  font-size: 28px;
+}
+.mo-privacy {
+  margin: 0;
+  color: var(--m-text-dim);
+  font-size: var(--m-fs-md);
+  max-width: 56ch;
+}
+
+.mo-card {
+  background: var(--m-surface);
+  border: 1px solid var(--m-border);
+  border-radius: var(--m-r-lg);
+  overflow: hidden;
+  box-shadow: var(--m-shadow-card);
+}
+.mo-card-head {
+  padding: 16px 18px 0;
+}
+.mo-card-head h2 {
+  margin: 0;
+  font-size: var(--m-fs-lg);
+}
+.mo-card-head p {
+  margin: 6px 0 0;
+  color: var(--m-text-dim);
+  font-size: var(--m-fs-sm);
+  max-width: 60ch;
+}
+.mo-card-body {
+  padding: 14px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.mo-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.mo-row-label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.mo-row-label span {
+  font-weight: 550;
+}
+.mo-row-label small {
+  color: var(--m-text-faint);
+  font-size: var(--m-fs-xs);
+}
+
+/* segmented control */
+.mo-segmented {
+  display: inline-flex;
+  background: var(--m-surface-2);
+  border: 1px solid var(--m-border);
+  border-radius: var(--m-r-md);
+  padding: 2px;
+}
+.mo-seg {
+  border: 0;
+  background: transparent;
+  color: var(--m-text-dim);
+  padding: 6px 12px;
+  border-radius: var(--m-r-sm);
+  font-size: var(--m-fs-sm);
+  font-weight: 550;
+  cursor: pointer;
+  font-family: inherit;
+}
+.mo-seg.is-active {
+  background: var(--m-surface);
+  color: var(--m-text);
+  box-shadow: var(--m-shadow-sm);
+}
+
+/* toggle switch */
+.mo-toggle {
+  width: 42px;
+  height: 24px;
+  border-radius: var(--m-r-pill);
+  border: 0;
+  background: var(--m-surface-3);
+  cursor: pointer;
+  position: relative;
+  transition: background var(--m-dur);
+}
+.mo-toggle.is-on {
+  background: var(--m-accent);
+}
+.mo-toggle-knob {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform var(--m-dur) var(--m-ease);
+  box-shadow: var(--m-shadow-sm);
+}
+.mo-toggle.is-on .mo-toggle-knob {
+  transform: translateX(18px);
+}
+
+/* shortcuts */
+.mo-shortcuts {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.mo-shortcut {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: var(--m-fs-sm);
+}
+
+/* misc controls */
+.mo-import {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.mo-select {
+  width: auto;
+  min-width: 150px;
+}
+.m-btn input[type='file'] {
+  display: none;
+}
+.mo-status {
+  margin: 0;
+  font-size: var(--m-fs-sm);
+  color: var(--m-success);
+}
+.mo-status.is-error {
+  color: var(--m-danger);
+}
+.mo-sync-on {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  color: var(--m-success);
+  font-weight: 550;
+}
+.mo-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--m-fs-sm);
+  color: var(--m-text-dim);
+}
+
+.mo-footer {
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+  color: var(--m-text-faint);
+  font-size: var(--m-fs-xs);
+  padding-top: 8px;
+}

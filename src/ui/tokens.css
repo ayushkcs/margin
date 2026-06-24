@@ -1,0 +1,138 @@
+/*
+ * Margin design tokens — "color-coded editorial notebook".
+ *
+ * A calm, tactile neutral canvas (warm cream / near-black charcoal) with a
+ * dot-grid texture, a confident marigold signature, and a curated multi-hue
+ * accent palette (see constants NOTE_COLORS) that color-codes groups. Vibrancy
+ * comes from content, not from gradients everywhere. Defined on `:host` and
+ * `.margin-app`; theme via `data-theme`, motion via `data-motion`.
+ */
+:host,
+.margin-app {
+  --m-amber: #ff9f43;
+  --m-amber-deep: #e6892a;
+  --m-indigo: #211f26;
+
+  /* ---- Light: warm cream paper ---- */
+  --m-bg: #f3efe6;
+  --m-surface: #fffdf8;
+  --m-surface-2: #ece7db;
+  --m-surface-3: #ddd6c6;
+  --m-border: #e4ded0;
+  --m-border-strong: #cdc5b1;
+  --m-text: #201e25;
+  --m-text-dim: #5a5667;
+  --m-text-faint: #918d9d;
+  --m-accent: #e6892a;
+  --m-accent-soft: #fbe7c6;
+  --m-accent-ring: rgba(230, 137, 42, 0.34);
+  --m-on-accent: #2a1a05;
+  --m-danger: #d6463f;
+  --m-danger-soft: #f7ddd8;
+  --m-success: #1a9e7d;
+  --m-link: #3457c4;
+
+  --m-dot: rgba(40, 35, 24, 0.07);
+  --m-glass: rgba(255, 253, 248, 0.74);
+  --m-glass-border: rgba(255, 255, 255, 0.7);
+  --m-glow-warm: rgba(255, 205, 110, 0.16);
+  --m-glow-cool: rgba(150, 170, 255, 0.08);
+  --m-accent-grad: linear-gradient(135deg, #ffb35e, #e6892a);
+  --m-primary-bg: #201e25;
+  --m-primary-fg: #fbf8f1;
+  --m-card-grad: none;
+
+  --m-shadow-sm: 0 1px 2px rgba(33, 31, 38, 0.06);
+  --m-shadow-card: 0 1px 1px rgba(33, 31, 38, 0.04), 0 4px 12px -8px rgba(33, 31, 38, 0.14);
+  --m-shadow-hover: 0 2px 4px rgba(33, 31, 38, 0.06), 0 18px 36px -16px rgba(33, 31, 38, 0.24);
+  --m-shadow: 0 12px 40px -14px rgba(33, 31, 38, 0.2), 0 3px 10px -5px rgba(33, 31, 38, 0.12);
+  --m-shadow-pop: 0 26px 64px -20px rgba(33, 31, 38, 0.26), 0 5px 16px -8px rgba(33, 31, 38, 0.14);
+  --m-overlay: rgba(33, 31, 38, 0.28);
+  --m-ring: 0 0 0 3px var(--m-accent-ring);
+
+  /* Radii — crisp, not bubbly */
+  --m-r-sm: 8px;
+  --m-r-md: 11px;
+  --m-r-lg: 14px;
+  --m-r-xl: 18px;
+  --m-r-pill: 999px;
+
+  /* Spacing */
+  --m-s1: 4px;
+  --m-s2: 8px;
+  --m-s3: 12px;
+  --m-s4: 16px;
+  --m-s5: 20px;
+  --m-s6: 24px;
+
+  /* Typography */
+  --m-font: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, system-ui, sans-serif;
+  --m-mono: ui-monospace, SFMono-Regular, 'SF Mono', 'Cascadia Code', Menlo, Consolas, monospace;
+  --m-fs-xs: 11px;
+  --m-fs-sm: 12.5px;
+  --m-fs-md: 14px;
+  --m-fs-lg: 15.5px;
+  --m-fs-xl: 19px;
+
+  /* Motion — snappy & confident */
+  --m-dur-fast: 110ms;
+  --m-dur: 180ms;
+  --m-dur-slow: 380ms;
+  --m-ease: cubic-bezier(0.2, 0.7, 0.3, 1);
+  --m-ease-spring: cubic-bezier(0.34, 1.5, 0.5, 1);
+}
+
+/* ---- Dark: near-black warm charcoal ---- */
+:host([data-theme='dark']),
+.margin-app[data-theme='dark'] {
+  --m-bg: #161518;
+  --m-surface: #1f1e23;
+  --m-surface-2: #29282f;
+  --m-surface-3: #34323b;
+  --m-border: #2e2c35;
+  --m-border-strong: #46434f;
+  --m-text: #f3f1f6;
+  --m-text-dim: #a9a5b6;
+  --m-text-faint: #706d7e;
+  --m-accent: #ffa94d;
+  --m-accent-soft: rgba(255, 169, 77, 0.16);
+  --m-accent-ring: rgba(255, 169, 77, 0.34);
+  --m-on-accent: #2a1a05;
+  --m-danger: #ff6b6b;
+  --m-danger-soft: rgba(255, 107, 107, 0.16);
+  --m-success: #1fc7a4;
+  --m-link: #8aa6ff;
+
+  --m-dot: rgba(255, 255, 255, 0.05);
+  --m-glass: rgba(31, 30, 35, 0.72);
+  --m-glass-border: rgba(255, 255, 255, 0.07);
+  --m-glow-warm: rgba(255, 169, 77, 0.07);
+  --m-glow-cool: rgba(140, 110, 255, 0.1);
+  --m-accent-grad: linear-gradient(135deg, #ffc173, #ffa94d);
+  --m-primary-bg: linear-gradient(180deg, #ffbe6a, #ffa235);
+  --m-primary-fg: #2a1a05;
+  --m-card-grad: none;
+
+  --m-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.45);
+  --m-shadow-card: 0 1px 0 rgba(0, 0, 0, 0.3), 0 4px 14px -8px rgba(0, 0, 0, 0.55);
+  --m-shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.35), 0 16px 32px -14px rgba(0, 0, 0, 0.72);
+  --m-shadow: 0 14px 44px -16px rgba(0, 0, 0, 0.7), 0 3px 10px -4px rgba(0, 0, 0, 0.5);
+  --m-shadow-pop: 0 26px 66px -20px rgba(0, 0, 0, 0.78), 0 5px 16px -8px rgba(0, 0, 0, 0.55);
+  --m-overlay: rgba(8, 7, 12, 0.58);
+}
+
+/* Reduced motion */
+:host([data-motion='reduce']),
+.margin-app[data-motion='reduce'] {
+  --m-dur-fast: 0ms;
+  --m-dur: 0ms;
+  --m-dur-slow: 0ms;
+}
+@media (prefers-reduced-motion: reduce) {
+  :host([data-motion='system']),
+  .margin-app[data-motion='system'] {
+    --m-dur-fast: 0ms;
+    --m-dur: 0ms;
+    --m-dur-slow: 0ms;
+  }
+}
